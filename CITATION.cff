@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use Formula #58.3 or the Morse Ξ Weather Forecaster, please cite this archived release."
+title: "Morse Ξ Framework — Formula #58.3: Self-Starting Synoptic Genesis & Planetary Weather Master Equation"
+version: "58.3.0"
+date-released: 2026-12-24
+authors:
+  - family-names: "Morse"
+    given-names: "Patrick"
+doi: "10.5281/zenodo.25613036"
+url: "https://codepen.io"
+keywords:
+  - "Morse Xi Framework"
+  - "Formula 58.3"
+  - "Atmospheric River Forecasting"
+  - "Land Surface Friction Coefficient"
+  - "Cosmic Clock"
+  - "Synoptic Meteorology"
+license: "CC-BY-4.0"
