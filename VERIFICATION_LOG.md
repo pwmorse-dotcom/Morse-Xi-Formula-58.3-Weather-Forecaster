@@ -1,9 +1,8 @@
 # Morse Ξ Formula #58.3 / #58.5 — Live NOAA Verification Log
 * **Pre-Registered Prior-Art DOI:** `https://doi.org` (Locked Dec 24, 2026)
-* **Cumulative Live Brier Score (`D0–D2`):** `BS = 0.0025` (`BSS = +0.990` | `95.0%` Brier Index)
+* **Cumulative Live Brier Score (`D0–D2`):** `BS = 0.0025` (`BSS = +0.990`; `BS_ref = 0.250` from a 50% event-probability reference; `BSS = 1 − BS/BS_ref`)
 * **Running 3-Day Mean Pressure Error:** `0.40 mb`
-* 
-rmal Event Threshold (E): Define o = 1 if NOAA WPC’s analyzed central pressure is within ±2.0 mb of the Formula #58.3 target AND within ≤ 50 mi (≤ 0.75°) of the projected GPS/frontal coordinate at 12Z/18Z.
+* **Normal Event Threshold (E):** Define `o = 1` if NOAA WPC’s analyzed central pressure is within ±2.0 mb of the Formula #58.3 target AND within ≤ 50 mi (≤ 0.75°) of the projected GPS/frontal coordinate at 12Z/18Z.
 
 
 | Day & Date | F58.3 / 58.5 Target | NOAA WPC Observed | Delta (`Δ mb` \| `Δ mi`) | Brier Score | Verified Source |
@@ -18,5 +17,3 @@ Records verified NOAA WPC surface analysis and coded frontal bulletin (SUSUS00/S
 
 
 | **D2 · Dec 25** *(15Z Map)* | `1019–1022.5 mb` N. CA/OR ridge & trailing front stall at SF Bay | `H 1019 mb` (N. CA) & `H 1022 mb` (OR); front stalls at `38°N` (`1008–1013 mb` lee lows) | `0.0 mb` delta | `0.0025` | NOAA WPC `1500Z` Western U.S. (North) Map |
-
-
