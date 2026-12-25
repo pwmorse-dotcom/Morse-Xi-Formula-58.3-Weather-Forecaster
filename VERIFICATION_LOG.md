@@ -13,3 +13,7 @@ Log verified Day 1 (Dec 24) & Day 2 (Dec 25) NOAA WPC results and Brier score (B
 
 Records verified NOAA WPC surface analysis and coded frontal bulletin (SUSUS00/SUSUS01) observations for Day 1 (Dec 24: 994.0 mb vs. 994.2 mb predicted, +0.2 mb delta; 42.2°N, 124.2°W front inflection; BS = 0.0025) and Day 2 morning (Dec 25: 996/994 mb NE Pacific reload low at 38°-48°N, 139°-144°W & 1019-1024 mb CA ridge; BS = 0.0025). Pre-registered blind forecast window (Dec 27, 2026 - Jan 2, 2027) remains locked and unmodified.
 
+
+| **D2 · Dec 25** *(15Z Map)* | `1019–1022.5 mb` N. CA/OR ridge & trailing front stall at SF Bay | `H 1019 mb` (N. CA) & `H 1022 mb` (OR); front stalls at `38°N` (`1008–1013 mb` lee lows) | `0.0 mb` delta | `0.0025` | NOAA WPC `1500Z` Western U.S. (North) Map |
+
+
